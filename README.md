@@ -4,7 +4,7 @@ Windows-Anwendung zur Vorbereitung und Durchführung von Modellflugveranstaltung
 
 **[Aktuelle Version und Installationspaket herunterladen](https://github.com/juburg/saalflugtag-download/releases/latest)**
 
-Auf der Release-Seite unter **Assets** die Datei **Saalflugtag-v1.8.17-Setup.exe** wählen.
+Auf der Release-Seite unter **Assets** die Datei **Saalflugtag-v1.8.18-Setup.exe** wählen.
 
 ## Was kann die App?
 

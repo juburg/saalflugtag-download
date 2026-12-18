@@ -28,6 +28,14 @@ Eine Blockierung für die App aufheben. Berechtigungen gelten getrennt je Browse
 
 Die gewünschten Ansichten über die Kopfzeile der App öffnen beziehungsweise die dort bereitgestellten QR-Codes verwenden. Der Verwaltungsrechner muss laufen und aus demselben lokalen Netz erreichbar sein. Eine Auswahl der Pilotenkennung genügt für die Startprognosen; ein persönlicher QR-Zugang wird erst für eigene Modellwechsel benötigt.
 
+## Kamera und Monitor-Livebild
+
+- Kamera beziehungsweise Video-Capture-Gerät am Verwaltungsrechner anschließen. Autofokus, Belichtung und Weißabgleich bei Bedarf vorab mit den Geräteeinstellungen der Kamera anpassen.
+- Die App am Verwaltungsrechner über `localhost` in Chrome oder Edge öffnen. Unter **Einstellungen → Monitor · Livebild** die Kamera wählen und starten; den Kamerazugriff im Browser erlauben. Kameraton wird nicht übertragen.
+- Den lokalen Monitor über **Monitor öffnen** starten. Auf einem separaten Rechner denselben Monitor-Link aus der App verwenden; der Verwaltungsrechner muss im selben lokalen Netz erreichbar sein. Den vorhandenen Zugangscode für weitere Bediengeräte eingeben. Dieser Monitorzugang erlaubt ausschließlich die Anzeige.
+- Bildart und Videoanteil für **Lokaler Monitor** und **Externer Monitor** getrennt einstellen. Kameraquelle und Digitalzoom gelten gemeinsam. Insgesamt werden zwei gleichzeitige Livebild-Empfänger unterstützt.
+- Verbindung, Starterinfo und Bildqualität vor der Veranstaltung mit den tatsächlich verwendeten Geräten prüfen. Ohne verfügbares Livebild zeigt der Monitor das Programm.
+
 ## Vor dem Veranstaltungstag
 
 - Teilnehmer, Anwesenheit, Zeitrahmen und Startlisten kontrollieren.

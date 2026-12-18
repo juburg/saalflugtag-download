@@ -4,7 +4,7 @@ Windows-Anwendung zur Vorbereitung und Durchführung von Modellflugveranstaltung
 
 **[Aktuelle Version und Installationspaket herunterladen](https://github.com/juburg/saalflugtag-download/releases/latest)**
 
-Auf der Release-Seite unter **Assets** die Datei **Saalflugtag-v1.8.18-Setup.exe** wählen.
+Auf der Release-Seite unter **Assets** die Datei **Saalflugtag-v1.8.27-Setup.exe** wählen.
 
 ## Was kann die App?
 
@@ -15,6 +15,7 @@ Auf der Release-Seite unter **Assets** die Datei **Saalflugtag-v1.8.18-Setup.exe
 - Modell-Begleitmusik und Hintergrundmusik mit getrennten Ausgängen für Halle und lokale Hörprobe steuern.
 - Regie, Moderation, Musik-Regie, Monitor und Pilotenanzeigen auf einem gemeinsamen Veranstaltungsstand halten.
 - Tagesplan und persönliche Startprognosen auf Smartphones im lokalen Veranstaltungsnetz anzeigen.
+- Kamera-Livebild auf lokalem und externem Monitor anzeigen; Programm und Video nebeneinander oder mit Starterinfo darstellen.
 - Veranstaltungsdaten sichern und für weitere Jahrgänge vorbereiten.
 
 ## Erste Schritte
